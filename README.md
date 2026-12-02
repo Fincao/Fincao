@@ -6,7 +6,7 @@
 
 - 💬 Me pergunte sobre **PHP, SQL, JavaScript, React-Native, C++, Playwright**
 
-- ⚡ Atualmente estudando **Testes automatizados**
+- ⚡ Atualmente estudando **Testes Automatizados**
 
 - 🤖 Curto muito mexer com **IOT** & **Pentesting**
 
